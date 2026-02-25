@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Array Examples 
+
+        // 1. For loop with Array 
+        let fruits = ["apple", "banana", "mango"];
+        for (let i = 0; i < fruits.length; i++){
+            console.log(fruits[i]);
+        }
+        // Output : apple banana mango
+
+
+
+
+        // 2. while loop with Array 
+        let nums = [10,20,30,40];
+        let i = 0;
+        while (i < nums.length){
+            console.log(nums[i]);
+            i++;
+        }
+        // Output: 10 20 30 40 
+
+
+
+
+        // 3. do...while loop Array 
+        let colors = ["red", "green", "blue", "orange"];
+        let j = 3;
+        do{
+            console.log(colors[j]);
+            j++;
+        }while (j < colors.lengths);
+        // Output: red green blue 
+
+
+
+
+        // 4. Break in Array loop
+        let numbers = [1,2,3,4,5,6];
+        for (let n of numbers){
+            if (n === 3) break;
+            console.log(n);
+        }
+        // Output: 1 2 
+
+
+
+
+        // 5. continue in Array loop 
+        let number = [1,2,3,4];
+        for (let n of number){
+            if( n === 3) continue;
+            console.log(n);
+        }
+        // Output: 1 2 4 5
+
+
+
+
+        // 6. for...of with Array 
+        let fruit = ["apple", "Orange", "Banana", "Mango"];
+        for (let fruit of fruits){
+            console.log(fruit);
+        }
+        // Output: apple banana mango
+
+
+
+
+        // OBJECT EXAMPLE 
+
+        // 1. for...in Object 
+        let student = {name: "rahul", age: 20, grade: "A"};
+
+        for (let key in student){
+            console.log(key,student[key]);
+        }
+        // Output: 
+        // name Rahul
+        // age 20
+        // grade A 
+
+
+        
+       // 2. Normal for loop with Object keys 
+       let car = { brand: "Toyota", modal: "Fortuner", year: 2022};
+       let keys = Object.keys(car);
+
+       for (let i = 0; i < keys.length; i++){
+        console.log(keys[i], car[keys[i]]);
+       }
+       // Output:
+       // brand Toyota 
+       // model Frotuner 
+       // year 2022
+
+
+     // do while loop with Objects entries 
+
+     let user = {id: 101, name: "Bhupendra", role: "developer"};
+     let entries = Object.entries(user);
+
+     let k = 0;
+     do{
+        console.log(entries[k][0],":", entries[k][1]);
+        k++;
+     } while (k < entries.length);
+
+     // Output:
+     // id : 101
+     // name : Bhupendra
+     // role : developer
+
+
+     
+
+      
+       
+
+
+
+    </script>
+</body>
+</html>

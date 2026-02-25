@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Call before declration (hosting works)
+        greet();
+
+        function greet(){
+            console.log("hello from Function Declratrion!");
+        }
+
+
+        // Example 
+        const Greet = function(){
+            console.log("Hello from Function Expression!");
+        }
+
+        Greet();
+
+
+        // Arrow Function 
+        const vid = () =>{
+            console.log("Hello from Arrow Function!");
+        };
+
+        vid();
+
+        // One-liner example 
+        const add = (a,b) => a + b;
+        console.log(add(5, 10));
+
+        // Anonymous Function
+        setTimeout(function(){
+            console.log("hello from Anonymous Function after 1 sec!");
+        }, 1000);
+
+        //OUTPUT :  hello form Anonymous Function after 1 sec!
+
+        
+        // Parameters 
+        function sum(a,b) {//a,b = parameters
+            console.log("Sum is:", a+b);
+        }
+        sum(10,30); // Arguments diye 
+        // Output : Sum is : 40
+
+        // Arguments 
+        function dip(name){// name = parameter
+            console.log("hello", name);
+        }
+        dip("Bhupenmdra"); // "Bhupendra" = argument
+        dip("Fatima");  //  "Fatima" = argument
+
+        // Output 
+        // Hello Bhupendra 
+        // Hello Fatima 
+    </script>
+</body>
+</html>

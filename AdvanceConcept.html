@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Default Parameter
+        function greet(name="Guest"){
+            console.log("Hii" + name);
+        }
+        greet();
+
+        //Output: Hii guest
+
+
+
+        //Rest Parameters 
+        function sum(...nums){
+            return nums.reduce((a,b)=>a+b,0);
+        }
+        console.log(sum(1,2,3)); 
+        //Output 6
+
+
+
+        // Callback Function 
+        function proData(data, callback){
+            callback(data);
+        }
+        proData("hello", console.log);
+
+        // Recursion
+        function fact(n){
+            return n<=1 ? 1: n*fact(n-1);} 
+  
+        console.log(fact(5)); // 120
+
+
+        // IIFE (Immediately Invoked Function Expression)
+    (function(){ console.log("Run immediately"); })();
+
+
+    </script>
+</body>
+</html>
